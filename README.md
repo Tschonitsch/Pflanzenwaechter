@@ -22,3 +22,5 @@ This is a school project.
 - Moisture Sensor
 
 ![TopPlate](./TopPlate.png)
+
+<img src="./TopPlate.png" width="500">
