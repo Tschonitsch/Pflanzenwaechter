@@ -22,4 +22,6 @@ This is a school project.
 - Moisture Sensor
 
 ### TopPlate
-<img src="./TopPlate.png" width="255">
+<img src="./TopPlateFront.png" width="255">
+<img src="./TopPlateBack.png" width="255">
+
