@@ -1,34 +1,51 @@
 /*
----------- Pflanzenwaechter ----------
-Christoph
+______  __ _                                                  _     _            
+| ___ \/ _| |                                                | |   | |           
+| |_/ / |_| | __ _ _ __  _______ _ ____      ____ _  ___  ___| |__ | |_ ___ _ __ 
+|  __/|  _| |/ _` | '_ \|_  / _ \ '_ \ \ /\ / / _` |/ _ \/ __| '_ \| __/ _ \ '__|
+| |   | | | | (_| | | | |/ /  __/ | | \ V  V / (_| |  __/ (__| | | | ||  __/ |   
+\_|   |_| |_|\__,_|_| |_/___\___|_| |_|\_/\_/ \__,_|\___|\___|_| |_|\__\___|_|   
 
-Input:
-	Soil Moisture Sensor
-    3 Taster
-    	bedienung für die UI
+                         PROJECT OVERVIEW
+----------------------------------------------------------------
 
-Output:
-	LCD Bildschirm
-    LED die bei dunkelheit an geht
-    
-    Lautsprecher
-    Wasser Pumpe
-    
-UI:
-	Main menu
-        2 auswahl möglichkeiten
-            Setting
-                Einstellung von werte bereichen
-                    Feuchtigkeit
-                    Helligkeit
-			Auslesemenu
-            	Feuchtigkeit anzeige
-                Helligkeit anzeige
+INPUTS:
+  Sensors:
+    - Soil moisture sensor
+    - Light sensor (LDR)
 
----------- Pflanzenwaechter ----------
+  Controls:
+    - 4 buttons for user interface navigation
+      - UP
+      - DOWN
+      - OK
+      - INTERRUPT
+
+OUTPUTS:
+  Display:
+    - LCD display (16x2)
+
+  Actuators:
+    - LED (turns on when it gets dark)
+    - Speaker / Buzzer (warning signal when soil is too dry)
+    - Water pump
+
+USER INTERFACE (UI):
+
+  1. Main Menu
+     - Display current sensor readings
+     - Selection between two menu options
+
+  2. Settings
+     - Adjust soil moisture threshold
+     - Adjust brightness threshold
+
+  3. Monitoring
+     - Display current soil moisture level
+     - Display current brightness level
+
+----------------------------------------------------------------
 */
-
-
 
 #include <Adafruit_LiquidCrystal.h>
 
