@@ -21,7 +21,11 @@ This is a school project.
 - I2C LCD Display
 - Moisture Sensor
 
+<div align="center">
+
 ### TopPlate
+
 <img src="./TopPlateFront.png" width="255">
 <img src="./TopPlateBack.png" width="255">
 
+</div>
