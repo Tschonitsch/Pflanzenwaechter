@@ -25,7 +25,9 @@ This is a school project.
 
 ### TopPlate
 
+<img src="./TinkerCad.png" width="300">
 <img src="./TopPlateFront.png" width="255">
 <img src="./TopPlateBack.png" width="255">
 
 </div>
+
