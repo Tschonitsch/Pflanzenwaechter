@@ -47,45 +47,65 @@ USER INTERFACE (UI):
 ----------------------------------------------------------------
 */
 
+// ---------- ----------
+
+// ---------- Libraries ----------
 #include <Adafruit_LiquidCrystal.h>
+// ---------- Libraries ----------
 
-// LCD in Tinkercad
+// ---------- LCD Display ----------
 Adafruit_LiquidCrystal lcd(0);
+// ---------- LCD Display ----------
 
-// Sensoren
+// ---------- Sensors ----------
+// -- Analog Inputs --
 const byte BODEN_PIN = A0;
 const byte LDR_PIN = A2;
 const byte POTI_PIN = A3;
+// ---------- Sensors ----------
 
-// Taster
+// ---------- Buttons ----------
+// -- Digital Inputs --
 const byte TASTER_HOCH = 4;
 const byte TASTER_RUNTER = 2;
 const byte TASTER_OK = 3;
+// ---------- Buttons ----------
 
-// Ausgaenge
+// ---------- Outputs ----------
+// -- LED and Buzzer --
 const byte LED_PIN = 9;
 const byte SUMMER_PIN = 11;
+// ---------- Outputs ----------
 
-// Bodenfeuchtigkeit: Kalibrierung
+// ---------- Calibration ----------
+// -- Soil Moisture Sensor --
 const int BODEN_TROCKEN = 0;
 const int BODEN_NASS = 539;
 
-// LDR: Kalibrierung
+// -- Light Sensor (LDR) --
 const int LICHT_DUNKEL = 54;
 const int LICHT_HELL = 974;
+// ---------- Calibration ----------
 
-// Grenzwerte
+// ---------- Thresholds ----------
+// -- Default Values in Percent --
 int feuchteGrenze = 35;
 int lichtGrenze = 30;
+// ---------- Thresholds ----------
 
-// Menue
-// 0 = Hauptmenue
-// 1 = Feuchtigkeit einstellen
-// 2 = Helligkeit einstellen
+/* ---------- Menu Control ----------
+   -- Menu Positions --
+   0 = Main Menu
+   1 = Set Moisture Level
+   2 = Set Brightness Level */
 byte menue = 0;
 byte auswahl = 0;
+// ---------- Menu Control ----------
 
+// ---------- Time Control ----------
+// -- Time of the Last Display Update --
 unsigned long letzteAnzeige = 0;
+// ---------- Time Control ----------
 
 // Tasterentprellung
 bool tasteGedrueckt(byte pin) {
